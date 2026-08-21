@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f8fc">
+<title>24 个希腊字母完整表</title>
+<style>
+:root{--bg:#f6f8fc;--card:#fff;--text:#172033;--muted:#697386;--line:#dde3ee;--header:#eef5ff;--accent:#2764d8;--accent2:#174eaf;--shadow:0 18px 50px rgba(24,39,75,.08)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}body{margin:0;min-height:100vh;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;color:var(--text);background:radial-gradient(circle at top left,rgba(39,100,216,.08),transparent 28rem),linear-gradient(180deg,#fbfcff,var(--bg))}
+button{font:inherit}.page{width:min(1520px,calc(100% - 32px));margin:auto;padding:44px 0 56px}.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:24px}h1{margin:0;font-size:clamp(28px,4.2vw,52px);line-height:1.12;letter-spacing:-.035em}.subtitle{margin:12px 0 0;color:var(--muted);font-size:clamp(14px,1.5vw,18px);line-height:1.7}.status{flex:none;color:var(--accent2);background:#eaf2ff;border:1px solid #d5e5ff;border-radius:999px;padding:9px 13px;font-size:13px;font-weight:700;white-space:nowrap}
+.table-shell{overflow:hidden;border:1px solid var(--line);border-radius:22px;background:rgba(255,255,255,.94);box-shadow:var(--shadow)}.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}table{width:100%;min-width:1180px;border-collapse:separate;border-spacing:0}thead th{padding:16px 14px;background:var(--header);border-bottom:1px solid #cddcf4;color:#18345f;font-size:15px;font-weight:800;text-align:center;white-space:nowrap}tbody td{padding:13px 14px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.55;vertical-align:middle}tbody tr:last-child td{border-bottom:none}tbody tr:hover td{background:#fbfdff}.center{text-align:center}.greek{font-family:"Times New Roman","Cambria Math",serif;font-size:27px;line-height:1;font-weight:700}.word{font-size:16px;font-weight:750;white-space:nowrap}.kk{white-space:nowrap;color:#2c3650;font-weight:650}.meaning{min-width:350px}
+.speak-btn{appearance:none;border:1px solid #cbdcfb;border-radius:999px;padding:8px 12px;background:#f4f8ff;color:var(--accent2);cursor:pointer;font-weight:800;font-size:13px;line-height:1;white-space:nowrap;transition:.15s;touch-action:manipulation}.speak-btn:hover{background:#e9f2ff;border-color:#aec9fa;box-shadow:0 5px 14px rgba(39,100,216,.12)}.speak-btn:active{transform:scale(.96)}.speak-btn.playing{background:var(--accent);border-color:var(--accent);color:#fff}.note{margin-top:18px;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.82);color:var(--muted);font-size:14px;line-height:1.7}.note strong{color:var(--text)}
+@media(max-width:760px){.page{width:min(100% - 20px,720px);padding:24px 0 36px}.hero{display:block;margin-bottom:16px}.status{display:inline-block;margin-top:14px}.table-shell,.table-scroll{overflow:visible;border:none;border-radius:0;background:transparent;box-shadow:none}table,thead,tbody,th,td,tr{display:block}table{min-width:0}thead{display:none}tbody{display:grid;gap:12px}tbody tr{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 10px 28px rgba(24,39,75,.06)}tbody td{display:grid;grid-template-columns:106px minmax(0,1fr);align-items:center;min-height:48px;padding:10px 13px;border-bottom:1px solid #edf0f5;text-align:left!important;background:transparent!important}tbody td:last-child{border-bottom:none}tbody td::before{content:attr(data-label);color:var(--muted);font-size:12px;font-weight:800}.greek{font-size:30px}.meaning{min-width:0}.speak-btn{width:max-content;min-height:38px;padding-inline:15px}}
+@media(max-width:390px){tbody td{grid-template-columns:92px minmax(0,1fr)}}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1420;--card:#161d2b;--text:#eef3ff;--muted:#aab5c8;--line:#2b3547;--header:#192944;--accent:#6ea1ff;--accent2:#9fc0ff;--shadow:0 18px 50px rgba(0,0,0,.26)}body{background:radial-gradient(circle at top left,rgba(75,127,226,.12),transparent 28rem),linear-gradient(180deg,#111723,var(--bg))}.status{background:#192a47;border-color:#2e4870}.table-shell,.note{background:rgba(22,29,43,.94)}tbody tr:hover td{background:#192130}.speak-btn{background:#172844;border-color:#35517e}.speak-btn:hover{background:#1c3154;border-color:#5077b8}@media(max-width:760px){tbody tr{background:#161d2b}}}
+</style>
+</head>
+<body>
+<main class="page">
+<header class="hero"><div><h1>24 个希腊字母完整表</h1><p class="subtitle">大写、小写、英文名称、KK 音标、中文名称、常见含义，并支持点击发音。</p></div><div class="status" id="voiceStatus">🔊 点击按钮试听发音</div></header>
+<section class="table-shell"><div class="table-scroll"><table><thead><tr><th>序号</th><th>大写</th><th>小写</th><th>英文名称</th><th>KK 音标读音</th><th>KK 音标</th><th>中文名称</th><th>常见含义 / 用途</th></tr></thead><tbody id="alphabetBody"></tbody></table></div></section>
+<div class="note"><strong>发音说明：</strong>“发音”按钮使用浏览器内置语音合成，以美式英语朗读英文名称；其发音目标与表中的 KK 音标一致。不同操作系统和浏览器提供的语音音色可能略有差异。</div>
+</main>
+<script>
+const alphabet=[
+[1,"Α","α","Alpha","/ˈælfə/","阿尔法","角度、显著性水平、透明度、系数；常表示“第一个、初始”"],
+[2,"Β","β","Beta","/ˈbetə/","贝塔","回归系数、测试版本、粒子、金融风险系数"],
+[3,"Γ","γ","Gamma","/ˈɡæmə/","伽马","伽马函数、γ 射线、比热比、参数"],
+[4,"Δ","δ","Delta","/ˈdɛltə/","德尔塔","变化量、差值，如 Δx"],
+[5,"Ε","ε","Epsilon","/ˈɛpsəˌlɑn/","艾普西隆","很小的正数、误差、极限定义中的 ε"],
+[6,"Ζ","ζ","Zeta","/ˈzetə/","泽塔","黎曼 ζ 函数、阻尼比等"],
+[7,"Η","η","Eta","/ˈetə/","伊塔","效率、黏度、参数"],
+[8,"Θ","θ","Theta","/ˈθetə/","西塔","角度、未知参数、算法复杂度中的 Θ"],
+[9,"Ι","ι","Iota","/aɪˈotə/","约塔","较少单独使用；可表示索引、映射等"],
+[10,"Κ","κ","Kappa","/ˈkæpə/","卡帕","曲率、条件数、介电常数等"],
+[11,"Λ","λ","Lambda","/ˈlæmdə/","拉姆达","波长、特征值、参数、匿名函数"],
+[12,"Μ","μ","Mu","/mju/","缪","总体均值、摩擦系数、微 10⁻⁶"],
+[13,"Ν","ν","Nu","/nu/","纽","频率、自由度、运动黏度等"],
+[14,"Ξ","ξ","Xi","/zaɪ/","克西","随机变量、阻尼、参数等"],
+[15,"Ο","ο","Omicron","/ˈɑməˌkrɑn/","奥密克戎","数学中较少使用，因为容易和字母 O、o 混淆"],
+[16,"Π","π","Pi","/paɪ/","派","圆周率 π、连乘符号 ∏"],
+[17,"Ρ","ρ","Rho","/ro/","柔","密度、相关系数、电阻率等"],
+[18,"Σ","σ","Sigma","/ˈsɪɡmə/","西格马","求和 ∑、标准差 σ、应力"],
+[19,"Τ","τ","Tau","/taʊ/","陶","时间常数、扭矩、剪应力；有时表示 2π"],
+[20,"Υ","υ","Upsilon","/ˈʌpsəˌlɑn/","宇普西隆","粒子物理等领域使用较多"],
+[21,"Φ","φ","Phi","/faɪ/","斐","黄金比例、角度、势函数、欧拉函数等"],
+[22,"Χ","χ","Chi","/kaɪ/","卡伊","卡方统计量 χ²、特征函数等"],
+[23,"Ψ","ψ","Psi","/saɪ/","普西","波函数、心理学符号等"],
+[24,"Ω","ω","Omega","/oʊˈmeɡə/","欧米伽","角速度、电阻单位、样本空间、渐近复杂度"]];
+const tbody=document.getElementById('alphabetBody'),statusEl=document.getElementById('voiceStatus');
+alphabet.forEach(([id,upper,lower,word,kk,zh,meaning])=>{const tr=document.createElement('tr');tr.innerHTML=`<td class="center" data-label="序号">${id}</td><td class="center greek" data-label="大写">${upper}</td><td class="center greek" data-label="小写">${lower}</td><td class="center word" data-label="英文名称">${word}</td><td class="center" data-label="KK 音标读音"><button class="speak-btn" type="button" data-word="${word}" aria-label="播放 ${word} 的发音">🔊 发音</button></td><td class="center kk" data-label="KK 音标">${kk}</td><td class="center" data-label="中文名称">${zh}</td><td class="meaning" data-label="常见含义 / 用途">${meaning}</td>`;tbody.appendChild(tr)});
+const synth=window.speechSynthesis;let voices=[];function loadVoices(){if(synth)voices=synth.getVoices()}if(synth){loadVoices();if('onvoiceschanged'in synth)synth.onvoiceschanged=loadVoices}else statusEl.textContent='当前浏览器不支持语音合成';
+function pickVoice(){return voices.find(v=>/^en-US$/i.test(v.lang)&&/Samantha|Ava|Jenny|Aria|Google US English|Microsoft/i.test(v.name))||voices.find(v=>/^en-US$/i.test(v.lang))||voices.find(v=>/^en-/i.test(v.lang))||null}
+function reset(){document.querySelectorAll('.speak-btn.playing').forEach(b=>{b.classList.remove('playing');b.textContent='🔊 发音'})}
+function speak(word,btn){if(!synth){alert('当前浏览器不支持语音合成功能，建议使用最新版 Chrome、Edge 或 Safari。');return}synth.cancel();reset();const u=new SpeechSynthesisUtterance(word);u.lang='en-US';u.rate=.78;u.pitch=1;u.volume=1;const v=pickVoice();if(v)u.voice=v;btn.classList.add('playing');btn.textContent='▶ 播放中';statusEl.textContent=`正在播放：${word}`;u.onend=()=>{reset();statusEl.textContent=`已播放：${word}`};u.onerror=()=>{reset();statusEl.textContent='发音播放失败，请检查浏览器语音设置'};synth.speak(u)}
+document.addEventListener('click',e=>{const b=e.target.closest('.speak-btn');if(b)speak(b.dataset.word,b)});document.addEventListener('visibilitychange',()=>{if(document.hidden&&synth){synth.cancel();reset()}});
+</script>
+</body>
+</html>
